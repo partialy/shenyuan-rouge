@@ -1,0 +1,6 @@
+{
+  "name": "吸血鬼幸存者：深渊割草",
+  "description": "像素精美风格的肉鸽割草动作游戏，包含局外天赋提升、多样化关卡BOSS、海量技能组合与虚拟摇杆/WASD控制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
